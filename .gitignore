@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# results
+results/
+results_r/
+
+# flake8
+.flake8
