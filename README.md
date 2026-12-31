@@ -2,7 +2,7 @@
 
 # What is This Repository?
 
-This repository contains code to reproduce the results in the “Illustrations” section of *Targeting and augmentation with truncated inverse probability weights*.
+This repository contains code to reproduce the results in the “Illustrations” section of "[**Targeting and augmentation with truncated inverse probability weights**](https://doi.org/10.5281/zenodo.25833052)".
 
 ## Setup
 
@@ -56,6 +56,20 @@ Rscript illustrations.r
 In Tables 1, 2 and S.3, each group of three rows lists augmentation, weighted intercept and clever covariate in that order.
 Bias, SD, SE and RMSE are in percentage points, and coverage is a percentage.
 The largest update is on the probability scale and is blank for augmentation.
+
+## Citation
+```bibtex
+@misc{tamano2026targeting,
+    author={Tamano, Shu},
+    title={Targeting and augmentation with truncated inverse probability weights},
+    year={2026},
+    month=dec,
+    publisher={Zenodo},
+    note={Preprint},
+    doi={10.5281/zenodo.25833052},
+    url={https://zenodo.org/records/25833052},
+}
+```
 
 ## Contact
 
